@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CafeOS</string>
+    <string name="title_activity_main">CafeOS</string>
+    <string name="package_name">com.sumit.cafeos</string>
+    <string name="custom_url_scheme">com.sumit.cafeos</string>
+</resources>
